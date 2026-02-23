@@ -1,0 +1,86 @@
+=============================================================================
+GUÍA DE ESTRUCTURA: MICROSERVICIO API LEGALBOT (VERSIÓN RAPIDAPI)
+=============================================================================
+Directorio sugerido: C:\inetpub\wwwroot\JP-LegalBot_API\
+
+Esta es la lista exacta de los archivos que necesitas en la nueva carpeta y 
+lo que debe contener cada uno. Todo lo relacionado con SQL, HTML, y 
+páginas web ha sido eliminado para máxima velocidad y seguridad.
+
+-----------------------------------------------------------------------------
+1. app.py (El nuevo servidor minimalista)
+-----------------------------------------------------------------------------
+QUÉ ES: El punto de entrada de la API. Solo recibe la petición y devuelve JSON.
+QUÉ DEBE TENER:
+- Importaciones básicas: Flask, request, jsonify.
+- La función de inicialización del RAG: get_rag_engine().
+- Un único endpoint: @app.route('/api/v1/consultar-reglamento', methods=['POST'])
+- Cero conexiones a base de datos SQL.
+- El código exacto que te proveí en el paso anterior.
+
+-----------------------------------------------------------------------------
+2. rag_engine.py (El Cerebro)
+-----------------------------------------------------------------------------
+QUÉ ES: El motor de búsqueda semántica e IA.
+QUÉ DEBE TENER:
+- Copia y pega el archivo EXACTAMENTE como lo tienes en tu proyecto V4.6.
+- No requiere ninguna modificación, ya que está perfectamente desacoplado.
+- Seguirá usando SentenceTransformer y AzureOpenAI.
+
+-----------------------------------------------------------------------------
+3. prompt.py (Las Personalidades)
+-----------------------------------------------------------------------------
+QUÉ ES: Las instrucciones de comportamiento para los agentes de la IA.
+QUÉ DEBE TENER:
+- Copia y pega el archivo exactamente como lo tienes en V4.6.
+- Contiene ROUTER_SYSTEM_PROMPT y get_functional_prompt().
+
+-----------------------------------------------------------------------------
+4. cache.py (El Lector de Memoria)
+-----------------------------------------------------------------------------
+QUÉ ES: El script que carga los documentos procesados en la memoria RAM.
+QUÉ DEBE TENER:
+- Copia y pega el archivo exactamente como lo tienes en V4.6.
+- Es vital para que rag_engine.py funcione sin consultar SQL.
+
+-----------------------------------------------------------------------------
+5. requirements.txt (Las Dependencias Limpias)
+-----------------------------------------------------------------------------
+QUÉ ES: La lista de librerías de Python necesarias para que funcione la API.
+QUÉ DEBE TENER:
+Debes editarlo para quitar pyodbc (SQL). Solo debe quedar lo esencial:
+- flask
+- openai
+- sentence-transformers
+- scikit-learn
+- numpy
+- python-dotenv
+
+-----------------------------------------------------------------------------
+6. .env (Las Llaves de Seguridad)
+-----------------------------------------------------------------------------
+QUÉ ES: Archivo oculto con tus credenciales.
+QUÉ DEBE TENER:
+- AZURE_OPENAI_KEY
+- AZURE_OPENAI_API_VERSION
+- AZURE_OPENAI_ENDPOINT
+- AZURE_OPENAI_DEPLOYMENT_NAME
+- PORT=5000 (o el puerto que vayas a exponer a RapidAPI)
+* NOTA: Borra todas las variables que empiecen con SQL_ (SQL_SERVER, SQL_USERNAME, etc.).
+
+-----------------------------------------------------------------------------
+7. CARPETAS DE DATOS (El Conocimiento Legal)
+-----------------------------------------------------------------------------
+- Carpeta /cache/: DEBES copiar aquí el archivo 'rag_cache.pkl'. Esta es tu
+  verdadera base de datos de alta velocidad.
+- Carpeta /data/ (Opcional pero recomendada): Copia los archivos .txt de los 
+  reglamentos por si el cache.py necesita regenerar el .pkl en algún momento.
+
+=============================================================================
+RESUMEN DE ARCHIVOS A ELIMINAR (NO COPIAR A LA NUEVA CARPETA):
+=============================================================================
+[X] Carpeta /templates/ (Todos los .html)
+[X] Carpeta /static/ (CSS, JS, imágenes)
+[X] utils/ocr_cleaner.py (Asumiendo que los textos ya están limpios)
+[X] debug_retrieval.py (No se necesita en producción)
+[X] warmup.py (Opcional, Flask levanta rápido sin él)

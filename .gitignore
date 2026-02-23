@@ -1,0 +1,30 @@
+# Credenciales - NUNCA subir
+.env
+
+# Local Claude memory
+.claude/
+
+# Static web files (no necesarios para la API)
+static/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

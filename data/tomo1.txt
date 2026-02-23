@@ -1,0 +1,683 @@
+TOMO 1 SISTEMA DE EVALUACION Y TRAMITACION DE PERMISOS PARA EL
+DESARROLLO
+CAPÍTULO 1.1 ORGANIZACION ADMINISTRATIVA
+REGLA 1.1.1 DISPOSICIONES GENERALES
+a. La Ley 161-2009, según enmendada, conocida como fa “Ley para la Reforma del Proceso
+de Permisos de Puerto Rico” (Ley 161-2009), cred un Sistema Integrado de Permisos del
+Gobierno de Puerto Rico. No empece a los esfuerzos desplegados, la fase de
+implementacién de la Ley 161-2009 quedé inconclusa, existiendo aun la necesidad de
+integrar y uniformizar, en alineacién productiva, a los demas componentes
+gubernamentales responsables de esa gestidén de permisos como los Municipios
+Auténomos.
+b. Actualmente, tras promulgarse fa Ley 19-2017, se cred un sistema uniforme para evaluar
+las solicitudes que se presenten relacionadas al desarrollo, construcción y uso de
+propiedades en Puerto Rico, tales como licencias, permisos, inspecciones, querellas,
+certificaciones, consultas, autorizaciones y cualquier tramite necesario para la operacion
+o que incida de alguna forma en la operacion de un negocio en Puerto Rico. Esto, a través
+del disefio de un sistema unificado de informacién computadorizado, mediante el cual se
+tramitara y evaluardn estos procesos en todo Puerto Rico con los objetivos de:
+1. Dar certeza y transparencia al proceso de otorgamiento de permisos, facilitado por
+un Reglamento uniforme, que brinde mayor celeridad a dicho proceso.
+2. Guiar la evaluacién y determinacién de solicitudes de permisos por profesionales de
+forma rdpida, integrada, eficaz y transparente en la Oficina de Gerencia de Permisos
+y Municipios Auténomos con Jerarquia de lata la lil.
+3, Lavalidacién de los procesos garantizando la seguridad, integridad y el mejoramiento
+continuo de todos sus componentes en la Junta de Planificacion.
+CAPÍTULO 1.2 JUNTA DE PLANIFICACION
+La Junta de Planificacién (JP) ejercera las funciones, deberes y responsabilidades delegadas
+en fa Ley 161-2009 0 cualquier otro estatuto que no sea incompatible con las disposiciones de
+la misma o con la Ley Num. 75 de 24 de junio de 1975, segdn enmendada, conocida como
+“Ley Organica de la Junta de Planificacion” (Ley Num. 75). Entre estos deberes estan:
+a. La JP, con la colaboracion de la Oficina de Gerencia de Permisos (OGPe), y las Entidades
+Gubernamentales Concermidas, segun aplique, prepararan y adoptaran, con sujecién a las
+disposiciones de la Ley 161-2009, las disposiciones contenidas en la Ley Num. 75, la Ley
+Num. 107 de 14 de agosto de 2020, segdn enmendada, conocida como el “Cédigo
+Municipal de Puerto Rico (Ley 107-2020), y la Ley Num. 38-2017, conocida como “Ley de
+Procedimiento Administrativo Uniforme” (Ley 38-2017), un Reglamento Conjunto para
+establecer:
+41. Un sistema uniforme de adjudicacién.
+2. Procesos uniformes para la evaluacién y expedicién de determinaciones finales,
+permisos y recomendaciones relacionados a obras de construccidn y uso de terrenos.
+3. Gulas de disefio verde para la capacitacién de los Profesionales Autorizados y a
+cualquier otra persona que le interese certificarse bajo estas en Puerto Rico.
+4. Procedimiento de auditorias y querellas a seguir por la JP, las Entidades
+2| REGLAMENTO CONJUNTO
+
+Gubernamentales Concernidas, y los Municipios Aut6nomos con Jerarquia de la lala
+lll, segdan apiique.
+5. Cualquier otro asunto que la Ley 161-2009 haya referido atenderse mediante
+reglamentacion y aquellas especificamente concernientes a la OGPe.
+b. La JP auditard las determinaciones finales y los permisos otorgados por la OGPe,
+Municipios Aut6nomos con Jerarquia de la | a la ill, o ef Profesional Autorizado; asi como
+las certificaciones que emitan los Inspectores Autorizados, al amparo de esta Ley.
+CAPÍTULO 1.3 OFICINA DE GERENCIA DE PERMISOS (OGPe)
+REGLA 1.3.1 DEBERES Y FACULTADES DE LA OGPe
+Los deberes y facultades de la OGPe, estan contenidas en la Ley 161-2009 y las mismas se
+ejercen a través de su Secretario Auxiliar, la Junta Adjudicativa de la OGPe, los Profesionales
+Autorizados, Inspectores Autorizados, Gerentes de Permisos o cualquier otro funcicnario
+facultado en Ley, quienes seguin aplique, emitiran determinaciones finales, permisos,
+licencias, certificaciones relacionados directa o indirectamente al desarrollo, el uso de
+terrenos y estructuras, con sujecidn a lo siguiente:
+a. Para aquellos procesos que se requiera de una notificacién al Centro para la Coordinacién
+de Excavaciones y Demoliciones, la OGPe servira de centro de presentacién de la misma.
+La OGPe o su Junta Adjudicativa, segun sea el caso, evaluard y emitira licencias y
+determinaciones finales para las consultas de variacién en uso, construccién y consultas
+de ubicacién, incluyendo, pero sin limitarse a las mejoras publicas, proyectos de impacto
+regional o suprarregionai.
+Aquellas acciones antes descritas que afecten terrenos ecolégicamente susceptibles o
+vulnerables deberdn tomar en consideracidn las recomendaciones emitidas por el DRNA
+La OGPe podra formalizar acuerdos interagenciales para expedir certificaciones, licencias
+o documentos de otras agencias, instrumentalidades, corporaciones gubernamentales o
+entidades gubernamentales que sean requeridos en el tramite y expedicidn de licencias,
+certificaciones o permisos para realizar u operar negocios en Puerto Rico.
+REGLA 1.3.2 UNIDADES DE PERMISOS
+a. La organizacién administrativa de la OGPe queda establecida por Unidades de Permisos,
+donde el Secretario Auxiliar, sus Gerentes y demas funcionarios que las componen
+tendran los deberes y responsabilidades que se establecen mediante la Ley 161-2009, las
+disposiciones de este Reglamento, asi como cualquier otro reglamento interno de la
+agencia que les sea aplicable.
+Las Unidades de Permisos evaluardan las solicitudes presentadas ante la OGPe y desde
+donde se emitiran todas las recomendaciones sobre las mismas.
+Las Unidades de Permisos de la OGPe y ias Entidades Gubernamentales Concernidas que
+las componen, son:
+1. Secretaria y Servicio al Cliente
+Permisos de Medioambiente
+Salud y Seguridad
+Infraestructura
+Divisién de Acreditacién de Profesionales Autorizados, inspectores Autorizados y
+Profesionales Licenciados
+NwWwPWw
+REGLAMENTO CONJUNTO [3
+
+Permisos de Uso
+Edificacién y Conservacién de Energia
+Consultas y Variaciones
+Revisiones Administrativas.
+10. Evaluacién de Cumplimiento Ambiental
+11. Cualquier otra divisién, unidad o componente operacional que la OGPe estime
+necesaria para el desempefio de jas obligaciones que le impone esta Ley. De igual
+modo, en dnimo de aunar, ahorrar y evitar la duplicidad de recursos, el Secretario
+Auxiliar podrd consolidar en todo o en parte las unidades o componentes
+operacionales antes descritos con otros componentes, oficinas o unidades de las
+Entidades Gubernamentales Concernidas.
+SECCION 1.3.2.1 JUNTA ADJUDICATIVA DE LA OGPe
+a. ta Junta Adjudicativa es el organismo adscrito a la OGPe, responsable de evaluar y
+adjudicar solicitudes de caracter discrecional; y que tiene los deberes y responsabilidades
+establecidos mediante !a Ley 161-2009, tas disposiciones de este Reglamento, asf como
+cualquier otro reglamento interno de la OGPe que les sea aplicable.
+b. Las determinaciones finales de la Junta Adjudicativa se consideraran determinaciones
+finales de la OGPe, quien:
+1. Notificard cualquier determinacion final de la Junta Adjudicativa a todas las partes
+en un término no mayor de diez (10) dias desde que se emite la misma.
+2. La notificacisn de determinacién final de la Junta Adjudicativa contendra
+determinaciones de hechos y conclusiones de derecho.
+SECCION 1.3.2.2 DIVISION DE EVALUACION DE CUMPLIMIENTO AMBIENTAL
+La Divisién de Evaluacién de Cumplimiento Ambiental {DECA) de !a OGPe tendra a su cargo
+la evaluacién y tramite de todos los documentos ambientales que se radiquen ante la
+agencia. El Director y los funcionarios de la DECA tienen los deberes y responsabilidades
+establecidos en la Ley 161-2009, las disposiciones de este Reglamento, el Regiamento de
+Evaluacion y Trémite de Documentos Ambientales (DRNA) en relacion al tramite de aquellas
+solicitudes de permisos que seran emitidos por la OGPe, asi como cualquier otro reglamento
+interno de la OGPe que les sea aplicable.
+CAPÍTULO 1.4 MUNICIPIOS AUTONOMOS CON CONVENIOS
+a. Los Municipios que en virtud de fo establecido en el Libro VI sobre Planificacién y
+Ordenamiento Territorial del Codigo Municipal de Puerto Rico, Ley 107-2020, tengan u
+obtengan del Gobierno Central un convenio de transferencia de facultades de la JP y de
+la OGPe, las competencias para fa evaluacion, concesién o denegacion de los permisos, le
+aplicaran todas las disposiciones de la Ley 161-2009, de este Reglamento, asi como
+cualquier otro reglamento de la OGPe o la JP que les sea aplicable.
+b. Los Municipios Auténomos con Jerarquia de la | a la lil podran emitir determinaciones
+finales y permisos, con sujecién a lo facultado en sus respectivos Convenios, a lo
+establecido en la Ley 161-2009, y a este Reglamento.
+4| REGLAMENTO CONJUNTO
+
+CAPÍTULO 1.5 PROFESIONAL AUTORIZADO (PA)
+a. El Profesional Autorizado (PA) debera estar capacitado, acreditado, y certificado por la
+OGPe; y podra emitir los permisos ministeriales sefialados en el Seccién 2.3.1.2 del Tomo
+Il de este Reglamento, utilizando el Sistema Unificado de Informacién (SUI).
+b. Los PA’s podran realizar el pago de estampillas adheridas y canceladas, o en forma digital,
+asociados a documentos, certificaciones u otros trabajos que fueren para obras de
+construccion, siempre y cuando, la accidén esté autorizada por sus respectivos colegios,
+juntas y licencias.
+CAPÍTULO 1.ó REGLAMENTO CONJUNTO DE PERMISOS
+REGLA 1.ó.1 TITULO
+Este Reglamento se denominara y citara como el “Reglamento Conjunto para la Evaluacién y
+Expedicién de Permisos relacionados al Desarrollo, Usos de Terrenos y Operacién de
+Negocios” 0 como el “Reglamento Conjunto”.
+REGLA 1.ó.2 PROPOSITO Y OBJETIVOS GENERALES
+Este Reglamento tiene el propdsito de detallar el sistema unificado de informacién
+relacionado al desarrollo y uso de terrenos, conforme a la politica publica esbozada en la Ley
+161-2009, a través de normas claras, objetivas y uniformes para el manejo agil y eficaz de
+procesos, consolidando en un solo lugar, en un orden ldgico y sin duplicacion innecesaria,
+todas las reglas aplicables a los mismos.
+REGLA 1.ó.3 AUTORIDAD
+a. Este Reglamento Conjunto se adopta al amparo y en armonia con las disposiciones del
+Artículo 15.1 de la Ley 161-2009.
+b. La preparacion de este reglamento estara exenta de cumplir con la Ley 416-2004, segin
+enmendada, conocida como la “Ley sobre Politica Publica Ambiental”.
+REGLA 1.ó.4 APLICABILIDAD
+a. Este Reglamento Conjunto aplicara a:
+1. Toda la extensién territorial de Puerto Rico y a toda persona natural y juridica,
+publica o privada, o cualquier agrupación de ellas, sobre las cuales el Gobierno de
+Puerto Rico tenga jurisdiccion; y
+2. Regira todos los aspectos procesales relacionados a la evaluacién y adjudicacién de
+una solicitud por parte de la OGPe, los Municipios Aut6nomos con Jerarquia de lala
+la Ill, del PA, y las Agencias Concernidas.
+b. Estas disposiciones no se aplicaran a ninguna mejora o adquisicién publica autorizada, o
+de otro modo emprendida, exclusivamente por el Gobierno de los Estados Unidos de
+América (EEUU).
+c. Estaran exentos de su aplicacién proyectos en armonia con las disposiciones de acuerdos
+colaborativos o contratos ejecutados entre las Entidades Gubernamentales Concernidas
+o los Municipios para cuya ejecucién no exista otra Entidad Gubernamental Concernida
+con injerencia.
+REGLAMENTO CONJUNTO |5
+
+REGLA 1.ó.5 TERMINOS UTILIZADOS
+Los vocablos y frases definidos en este Reglamento tendran el significado establecido en el
+mismo siempre que se empleen dentro de su contexto, estableciendo que:
+a. Cuando asi lo justifique su uso en este Reglamento se entendera que toda palabra usada
+en singular, también incluye el plural y viceversa; asi como el masculino incluira el
+femenino y viceversa.
+El texto de cualquier regla en este Reglamento tendra precedencia sobre cualquier figura
+0 representacion grafica en el mismo.
+Cuando se utilice el término “dias” en este Reglamento y el mismo esté relacionado a un
+término de tiempo, el mismo deberd ser interpretado como “dias naturales”, excepto
+cuando se indique expresamente otra cosa.
+Prevalecerd el texto en espafiol en caso de discrepancia, entre el texto en espafiol y su
+traduccién al inglés.
+El Tomo XII, Glosario de Planificacién, Evaluacién y Expedicién de Permisos Relacionados
+al Desarrollo, Uso de Terreno y Operacién de Negocios, provee un listado de los
+acrénimos comunes y referencia practica de términos y conceptos utilizados en este
+Reglamento.
+REGLA 1.ó.ó DISPOSICIONES DE OTROS REGLAMENTOS
+Las disposiciones de este Reglamento prevaleceran sobre cualquier otro Reglamento
+vigente que pueda ser de aplicacién al caso en particular.
+Sus disposiciones se complementaran e interpretardn a la luz de las politicas publicas
+establecidas mediante la Ley 161-2009.
+Aplicaran en fa jurisdiccién del municipio del Culebra, las disposiciones contenidas en el
+“Yolumen {Il — Reglamentacién del Plan de Ordenacién Territorial, Normas Especiales
+para el Municipio Auténomo de Culebra”, vigente, y la Ley Num. 66 de 22 de junio de
+1975, conocida como la “Ley de Conservacién y Desarrollo de Culebra”. Para todo aquello
+que no esté contemplado o que no conflijan con esta reglamentacién aplicara el
+Reglamento Conjunto, vigente, conforme lo dispuesto en ia Ley 161-2009.
+Las disposiciones de este Reglamento prevalecerén sobre las disposiciones de los
+siguientes reglamentos vigentes que puedan ser de aplicacién en cada caso en particular:
+1. Departamento de Salud (DS):
+a} Reglamento General de Salud Ambiental (Reglamento del Secretario de Salud
+Num. 135), Reglamento Num. 7655, Departamento de Estado, 29 de diciembre
+de 2008.
+2. Departamento de Hacienda (DH):
+a) Reglamento para implantar las disposiciones del Subtitulo D - impuestos sobre
+Bebidas Alcohdlicas y las Secciones 6026(a), 6026(b) y 6026(c) de la Ley Num. 120-
+de 31 de octubre de 1994, seguin enmendada, conocida como "Codigo de Rentas
+Internas de Puerto Rico de 1994", promulgado al amparo de la Seccién 6145(b)
+del Codigo que faculta al Secretario de Hacienda a aprobar aquellas reglas y
+reglamentos que sean necesarios para hacer efectivo el Subtitulo D de dicho
+Cédigo y de la Seccién 6130 del Cédigo que faculta al Secretario de Hacienda a
+adoptar los reglamentos necesarios para poner en vigor dicho Codigo; y para
+derogar los Reglamentos Nums. 1494 del 29 de septiembre de 1971; 2188 del 30
+de noviembre de 1976; 3022 del 2 de septiembre de 1983; 3023 del 2 de
+ó] REGLAMENTO CONJUNTO
+
+septiembre de 1983; 3024 del 2 de septiembre de 1983; 3025 del 2 de septiembre
+de 1983; 3026 dei 14 de septiembre de 1983; 3028 del 14 de septiembre de 1983;
+3134 del 2 de agosto de 1984; 3686 del 30 de noviembre de 1988; 4005 dei 17 de
+agosto de 1989; 4016 del 5 de septiembre de 1989; 4392 del 25 de enero de 1991;
+4716 del 17 de junio de 1992; 4745 del 30 de julio de 1992; 4856 del 29 de
+diciembre de 1992; 5085 del 9 de junio de 1994; 5127 del 5 de octubre de 1994;
+5128 del 5 de octubre de 1994; 6125 del ó de abril de 2000; 6256 del 29 de
+diciembre de 2000; y 6595 del 17 de marzo de 2003; Reglamento Num. 7432,
+Departamento de Estado, 30 de noviembre de 2007.
+b) Reglamento para impiantar las disposiciones del Subtitulo B - Arbitrios de la Ley
+Ndm. 120 de 31 de octubre de 1994, segun enmendada, conocida como "Cédigo
+de Rentas Internas de Puerto Rico de 1994", promulgado al amparo de la Seccién
+6130 del Codigo y de las Secciones 4 y 5 de la Ley Num. 11 de 22 de agosto de
+1933, segin enmendada, conocida como "Ley de Juegos de Azar", que facultan al
+Secretario de Hacienda a adoptar los Reglamentos necesarios para poner en vigor
+las disposiciones de dicho Cédigo y de dicha Ley; y para derogar el Reglamento
+Num. 7215 del 1 de septiembre de 2006; Reglamento Num. 7437, Departamento
+de Estado, 14 de diciembre de 2007.
+3. Departamento de Transportacién y Obras Publicas (DTOP}:
+a) Reglamento para reglamentar la inspeccién de vehiculos de motor, la certificacién
+de estaciones oficiales y personal, Reglamento Nim. 6271, Departamento de
+Estado, 2 de enero de 2001.
+b) Reglamento sobre normas y requisitos para obtener y renovar licencia de
+concesionario y distribuidor de vehiculos de motor y arrastres, Reglamento Num.
+6274, Departamento de Estado, 2 de enero de 2001.
+c) Enmienda al Reglamento 6271 para incorporar el procedimiento de cobro de la
+prima del Seguro de Responsabilidad Obligatorio en las Estaciones Oficiales de
+inspeccion de Vehiculos de Motor autorizadas al cobro de derechos de renovacién
+y a la entrega del correspondiente marbete, Reglamento Nim. 8617,
+Departamento de Estado, 16 de julio de 2015.
+REGIA 1.ó.7 PERMISOS Y CERTIFICACIONES
+Se prohibe expresamente realizar actividad alguna de desarrollo o de uso del terreno, en
+cualquier propiedad bajo la jurisdiccién de este Reglamento, sin que se obtengan todos los
+permisos, autorizaciones y certificaciones aplicables de la OGPe, los Municipios Auténomos
+con Jerarquia de la | a fa ill, el PA, el IA o las entidades gubernamentales competentes
+autorizadas a expedir los mismos.
+REGLA 1.ó.8 CLAUSULA DE SEPARABILIDAD
+Si cualquier disposicién, palabra, oracién, inciso, seccién o CAPÍTULO de este Reglamento fuera
+impugnado por cualquier razén ante un tribunal y declarado inconstitucional o nulo, tal
+sentencia no afectaré, menoscabard o invalidara las restantes disposiciones de este
+Reglamento, sino que su efecto se limitard a la disposicién, palabra, oracidn, inciso, seccién
+o CAPÍTULO asi declarado inconstitucional o nulo y la nulidad o invalidez de cualquier palabra,
+oracién, inciso, seccidn o CAPÍTULO en algun caso especifico no afectarad o perjudicara en
+sentido alguno su aplicacién o validez en cualquier otro caso, excepto cuando especifica y
+REGLAMENTO CONJUNTO \7
+
+expresamente se invalide para todos los casos.
+REGLA 1.ó.9 ACTUALIZACIONES Y ENMIENDAS
+Este Reglamento podra ser enmendado 0 actualizado, en cuyo caso:
+a. La enmienda de una parte de este Reglamento no requerira la enmienda de la totalidad
+del mismo.
+Enmiendas parciales al Reglamento Conjunto solo requeriran la adopcion por parte de la
+OGPe o las Entidades Gubernamentales Concernidas afectadas por las mismas y la
+aprobacion de la JP.
+Si la JP no esta de acuerdo con alguna enmienda propuesta, emitira una Resolucion en la
+que detallaré su objecién, en un término no mayor de treinta (30) dias desde la
+notificacion de la misma, y la devolveré a la OGPe 0 a las Entidades Gubernamentales
+Concernidas afectadas por las mismas, para que éstos enmienden el texto propuesto.
+Si no se puede llegar a un acuerdo en torno al texto propuesto, se sometera al
+Gobernador el texto sugerido, conjuntamente con la Resolucién de la JP recogiendo las
+objeciones; y sera el Gobernador quien tomara la decisién final en torno a la disposicion
+reglamentaria en disputa.
+SECCION 1.ó.9.1 ESTRUCTURA DEL REGLAMENTO CONJUNTO
+El Reglamento Conjunto esta ordenado en Tomos, Reglas y Secciones, con el fin de tener
+un documento manejable y estructurado.
+Cada Tomo tiene su tabla de contenido para facil referencia.
+Los Tomos del Reglamento Conjunto son los siguientes:
+Tomo! — Sistema de Evaluacién y Tramitacién de Permisos para el Desarrollo
+Tomo Il —Procedimientos Administrativos, Funciones y Actividades Delegadas
+Tomo Ill —Permisos para el Desarrollo de Negocios
+TomolV__—Licencias y Certificaciones para la Operacion de Negocios
+Tomo V — Urbanizaciones, Lotificaciones y Residenciales de Interés Social
+Tomo VI —Distritos de Calificacién
+Tomo VII —Procesos ante la Junta de Planificacién
+Tomo VIII — Edificabilidad y Construccién
+Tomo IX -—Infraestructura y Ambiente
+TomoX —Conservacidn de Recursos Historicos
+Tomo Xl -—Revisiones, Querellas, Multas y Auditorias
+Tomo XIl_ —Glosario de Planificacién
+d. Los Tomos del Reglamento Conjunto podran enmendarse de forma parcial, conforme a
+la Regla 1.ó.9 de este CAPÍTULO.
+REGLA 1.ó.10 CLAUSULA DEROGATORIA
+SECCION 1.ó.10.1 REGLAMENTOS
+Las Entidades Gubernamentales Concernidas del Gobierno de Puerto Rico y los
+municipios, revisaran, enmendaran o derogaraén sus reglamentos administrativos,
+érdenes administrativas, memorandos estableciendo procedimientos, politicas y
+formularios de permisos con la intencién de simplificar, aclarar y reducir los procesos de
+permisos para atemperarlos a la politica publica establecida mediante la Ley 161-2009 y
+8| REGLAMENTO CONJUNTO
+
+este Regiamento.
+b. No obstante, las disposiciones de los reglamentos de planificacién especiales no incluidos
+en este Reglamento, prevaiecen sobre las disposiciones de este Reglamento Conjunto.
+c. Los siguientes reglamentos de la JP, la OGPe y los Municipios Auténomos quedan
+derogados por este Reglamento:
+1. Reglamento Conjunto de Permisos para Obras de Construccion y Usos de Terrenos
+(Reglamento de Planificación Num. 31), con vigencia de 29 de noviembre de 2010
+y sus subsiguientes enmiendas.
+Reglamento para Regir la Auditoria de las Determinaciones Finales, Certificaciones
+y Permisos Expedidos (Reglamento Num. 8572, Departamento de Estado), con
+vigencia de 20 de marzo de 2015.
+Reglamento de Lotificacion y Urbanizacién (Reglamento de Planificación Nam. 34),
+con vigencia de 26 de febrero de 2016.
+Reglamento de Ordenación Territorial de aquellos Municipios Auténomos que no
+habian adoptado el Reglamento Conjunto del 2010.
+Reglamento de Procedimientos Adjudicativos de la Divisién de Reconsideracién de
+Determinaciones Finales de la Oficina de Gerencia de Permisos {(Reglamento Num.
+8457) con vigencia de 25 de marzo de 2014.
+Reglamento de Ordenacién de los Terrenos y la Forma Urbana de Vieques
+(ROTFUV), de 2016 y los documentos de Distritos de Ordenacién del Territorio y la
+Forma Urbana (DOTFU) de los Municipios de Barceloneta, Corozal, Lajas y Rincén,
+de 2016.
+SECCION 1.ó.10.2 RESOLUCIONES
+Las siguientes Resoluciones de la JP quedan derogadas por este Reglamento:
+a. Resoluciones Norma (JP)
+1. JP-218 ~ Estableciendo como Casos Especiales de Lotificaciones Simples aquellos que
+surjan en las Areas Especiales en Distritos Residenciales de Baja Densidad R-O en los
+Municipios de Aibonito y Barranquitas
+JP-218, Primera Extensión — Enmendando Resolucién Num. JP-218 donde se
+establecen como Casos Especiales de Lotificaciones Simples aquellos que surjan en
+Areas Especiales en Distritos Residenciales de Baja Densidad R-O en Aibonito y
+Barranquitas.
+JP-221 — Adoptando Norma para proveer para impedidos fisicamente rampas de
+accesos en aceras de nuevas urbanizaciones.
+JP-221, Primera Extensión — Enmendando Norma para proveer Rampas de Acceso
+para Impedidos Fisicamente en Aceras de Nuevas Urbanizaciones.
+JP-221, Segunda Extensién — Estableciendo Normas sobre Rampas de Acceso para
+los Fisicamente Impedidos en Aceras a Construirse y a Reconstruirse en
+Urbanizaciones Nuevas y Existentes.
+JP-232 — Estableciendo Normas y Requisitos de Construccién para Proyectos de
+Rehabilitacién en su sitio a Desarrollarse bajo las Disposiciones de la Seccién 312 de
+la Ley Federal de Vivienda.
+JP-93-253 — Estableciendo criterios para la consideracién de Segundas Plantas para
+Vivienda por la Administracién de Reglamentos y Permisos (ARPE).
+JP-93-253, Primera Extensién — Ampliando Criterios para la consideracién de
+Segundas Plantas para Viviendas por la Administracidén de Reglamentos y Permiso
+REGLAMENTO CONJUNTO 19
+
+(ARPE).
+JP-97-260 — Adoptando Normas que aplicarén en los Distritos de Zonificación
+comprendidos dentro los Limites de una Zona de Interés Turistico.
+10. JP-2010-297 — Resolucién para Establecer un Distrito Residencial Turistico de Baja
+Densidad (RT-B) en la Zona de Interés Turistico de los Municipios de Rincén-Afiasco.
+, JP-2010-298 — Para adoptar las especificaciones de Sistemas de Informacion
+Geografica (GIS) para la creacién de Geodatos de Calificacién y Clasificación de
+Puerto Rico.
+12. JP-2012-307 — Para requerir que los Planes de Ordenacidn y los documentos que
+conforman estos estén certificados por un Planificador Licenciado autorizado para
+ejercer come tal en Puerto Rico.
+13. JP-2015-312 — Para Adoptar las Guias de Auditoria de las Determinaciones Finales,
+Certificacién y Permisos Expedidos por los Profesionales Autorizados.
+14. JP-2016-315 — Para establecer disposiciones sobre los Planos de Calificacién de
+Suelos de los Planes Territoriales.
+15. JP-2016-315, Primera Extensién — Para establecer disposiciones sobre enmiendas a
+los planos de ordenacion de los municipios auténomos con delegacion de facultades
+otorgadas.
+16. JP-2016-316 — Para establecer que las disposiciones procesales contenidas en el
+Reglamento Conjunto para la Evaluacion y Expedicién de Permisos relacionados al
+desarrollo y uso de terrenos (Reglamento de Planificacién num. 31) son de aplicacién
+a los Municipios que cuentan con sus propios Reglamentos de Ordenacién.
+17. JP-2016-317, Sexta Extension — Para establecer Disposiciones sobre fa Ubicacién de
+Propuestas para el Cultivo, Manufactura, Fabricacién, Dispensacién, Distribucién e
+Investigacion de! Cannabis para Uso Medicinal.
+18. JP-2018-323 — Para establecer proceso de enmiendas a mapa de calificacién y
+disposiciones sobre la revision y adopcién de enmienda a los planos de ordenaciony
+geodatos de tos municipios auténomos con delegacién de facultades otorgadas.
+19. JP-2019-325 - Para Establecer el Procedimiento para la Otorgacién de Permisos,
+Instalacién y Operacién de las Micro Células.
+Resoluciones Interpretando {JP1)
+1. JPI-17-1 — Interpretacién de la Seccién 8.02 (1) del Reglamento de Zonificacion de la
+Zona Costanera y de Accesos a las Playas y Costas de Puerto Rico (Reglamento de
+Planificacién Num. 17.
+JPI-31-01-2011 — Para Interpretar las Secciones 5.2.7 y 8.1.7 del Reglamento
+Conjunto de Permisos para Obras de Construccién y Usos de Terrenos {Reglamento
+Numero 31).
+JPI-31-02-2011 — Para interpretar disposiciones sobre certificados de salud
+ambiental y certificados de prevencidn de incendios.
+JPI-31-03-2012 —Para interpretar definicién de lotificacibn en casos de
+arrendamientos para la instalacién y operacién de Sistemas Fotovoltaicos y
+Aerogeneradores según el Reglamento Conjunto (Reglamento de Planificacién
+Numero 31).
+JP1-31-03-2012, Primera Extensién ~ Para Hacer Extensiva las Disposiciones de la
+Resolucidn JPI-31-03-2012 al Arrendamiento de Parte de una Estructura y/o Parcela
+de Terreno para la Ubicacién de un Uso Relacionados con el Fin Principal.
+JPI-31-04-2012 — Para Aclarar e interpretar fas Disposiciones del Reglamento
+Conjunto en lo Referente a la Notificacién de Vecinos en Proyectos de Construccién,
+10| REGLAMENTO CONJUNTO
+
+Instalacién y Ubicación de Torres y Facilidades de Telecomunicaciones.
+JP!-31-05-2014 — Para aclarar el cardcter prospectivo y la naturaleza discrecional de
+las disposiciones del Reglamento Conjunto de Permisos para Obras de Construccién
+y Usos de Terrenos, contenida en la Sección 17.3.2.a.
+JPI-31-06-2014 — Para interpretar disposiciones sobre la ubicacién de Sistemas
+Fotovoitaicos segin el Reglamento Conjunto de Permisos para Obras de
+Construccidn y Uso de Terrenos (Reglamento de Planificación Ndm. 31).
+JPI-31-07-2015 — Para Interpretar Disposiciones sobre la Ubicacién de Sistemas
+Fotovoltaicos seguin el Reglamento Conjunto para la Evaluacién y Expedicién de
+Permisos Relacionados al Desarrollo y Uso de Terrenos Vigente (Reglamento de
+Planificacién Num. 31).
+10, JPI-31-08-2015, Primera Extensié6n — Para Interpretar Disposiciones sobre Co-
+Ubicacién en Torres de Telecomunicaciones según Reglamento Conjunto para la
+Evaluacién y Expedicién de Permisos Relacionados al Desarrollo y Uso de Terrenos
+vigente (Reg. de Planificación Num. 31).
+11. JPI-31-09-2016 — Para Interpretar Disposiciones sobre Verjas segdn el Reglamento
+Conjunto para la Evaluacién y Expedicién de Permisos Reiacionados al Desarrollo y
+Uso de Terrenos vigente (Reg. de Planificación Num. 31).
+12. §P1-31-09-2016, Primera Extensién — Para Interpretar Disposiciones sobre Verjas
+segun el Reglamento Conjunto para la Evaluaciédn y Expedicién de Permisos
+Relacionados ai Desarrollo y Uso de Terrenos vigente (Reg. de Planificacisn Num. 31).
+13. JPI-31-10-2017 ~ Resolucién para Aclarar y tomar providencias inmediatas ante !a
+Anulacién del Reglamento Conjunto para la Evaluacién y Expedicidn de Permisos
+Relacionados ai Desarrollo y Uso de Terrenos (Reglamento Num. 31), por el
+Honorable Tribunal de Apelaciones.
+14. 4PI-31-11-2017 — Para Aclarar e Interpretar la Seccidn 44.1.3 del Reglamento
+Conjunto Vigente sobre la Aplicacién de la Supremacia de las Especificaciones
+Vigentes de la Junta Reglamentadora de Telecomunicaciones de Puerto Rico (JRTPR),
+sobre cualquier otra Norma o Reglamento que esté en conflicto o duplicidad con el
+Reglamento 7393 de la JRTPR y el Reglamento Conjunto vigente.
+15. §P|-31-12-2017 — Para aclarar y establecer medidas transitorias relacionadas a
+disposiciones contenidas en la seccién 15.3.5 sobre prohibiciones del Inspector de
+Obra de Construccién del Reglamento Conjunto para la Evaluacién y Expedicién de
+Permisos Relacionados al Desarrollo y Uso de Terrenos (Reglamento de Planificación
+Num. 31).
+16. §P1-38-01-2019 — Para Interpretar ia Definicién de Lotificación en Casos de
+Arrendamiento de parte de una Estructura o Parcela de Terreno para la Ubicacién de
+un Uso Relacionado al Fin Principai.
+17. JPI-38-02-2020 — Para interpretar la Seccién 8.7.3.1 (c) del Reglamento Conjunto
+2019 a los fines de aclarar la aplicacid6n de una penalidad de doscientos délares
+($200.00) por cada afio si ha transcurrido mas de un (1) afio desde su expiracion.
+c. Resoluciones Eximiendo (JPE)
+1. JPE-2 - Para eximir al Departamento de Obras Publicas y la Autoridad de Carreteras
+de la presentacion de Planos de construccién de Carreteras y Adquisicién de Terrenos
+para los mismos fines.
+2. JPE-2 Enmienda - Para eximir al Departamento de Obras Publicas y la Autoridad de
+Carreteras de la presentacion de Planos de Construccién de Carreteras y Adquisicién
+de Terrenos para los mismos fines.
+REGLAMENTO CONJUNTO [il
+
+JPE-2 Tercera Enmienda - Para Eximir al Departamento de Obras Publicas y la
+Autoridad de Carreteras de la Presentacién de Pianos de Construccién de Carreteras
+y Adquisicién de Terrenos para los mismos fines.
+JPE-2 Cuarta Enmienda - Para eximir al Departamento de Recursos Naturales y
+Ambientales de la Radicacién de Consultas de Ubicacién para los Proyectos de
+Control de Inundaciones.
+JPE-2 Quinta Enmienda - Para Eximir al Departamento de Recursos Naturales y
+Ambientales de Presentar ante esta Junta la Adquisicién de Terrenos cuando estos
+sean para el Desarrollo de Obras de Control de Inundaciones.
+JPE-2 Séptima Extensién - Para eximir al Departamento de Recursos Naturales de la
+presentacin de Planos de construccidn para proyectos de infraestructura de control
+de inundaciones.
+JPE-S - Normas para Dispensar a la Administracién de Programas Sociales de la
+Presentacién de Planos de Inscripcién para Parcelas en Comunidades Rurales.
+JPE-7 - Eximiendo a la Compafiia de Fomento Industrial de la Presentacion de Planos
+de Construcción para Edificios industriales Tipicos.
+JPE-12 - Eximiendo a la Administracién de Programas Sociales de la Presentación de
+Proyectos de Subdivisién y cambio en Uso de Parcelas en Comunidades Rurales
+10. JPE-12 Enmienda (1967) - Eximiendo a la Administración de Programas Sociales de la
+Presentacién de Proyectos de Subdivisién y cambio en uso de Parcelas en
+Comunidades Rurales (reducir el frente minimo de Parcelas a Subdividirse a 12.0
+metros).
+11. JPE-12 Enmienda (1973) - Eximiendo a la Administracion de Programas Sociales de la
+Presentacién de Proyectos de Subdivision y Cambio en Uso de Parcelas en
+Comunidades Rurales a 12.0 metros.
+12. JPE-12 Extensién (1977) - Eximiendo a la Administracidn de Programas Sociales de la
+Presentacion de Desarrollos Preliminares para Uso Residencial en Areas Dedicadas
+para Uso Publico y de Subdivision de Parcelas en Comunidades Rurales.
+13. JPE-13 - Adoptando Normas de Disefio de Sistema de Abasto de Agua Potable en la
+Zona Rural.
+14. JPE-14 - Para Eximir a la Autoridad de Acueductos y Alcantarillados de la Presentacién
+de Planos de Construccién de Acueductos Rurales y Adquisicién de Terrenos para los
+mismos.
+15. JPE-14 Primera Extensién - Para Eximir a fa Autoridad de Acueductos y
+Alcantarillados de la Presentacién de Planos de Construccién de Varios Tipos de
+Proyectos.
+16. JPE-14 Segunda Extensién - Aclarar Particulares
+17. JPE-14 Tercera Extensión - Aclarar Particulares
+18. JPE-14 Cuarta Extensién - Haciendo Extensiva las Disposiciones de la Resolucion JPE-
+14 a la Autoridad para el Financiamiento de ia infraestructura de PR de la
+Presentacion de Planos de Construccién y de Proyectos de Adquisicién de varios tipos
+de Proyectos
+19. JPE-14 Quinta Extensién - Eximir a la Autoridad de Acueductos y Alcantarillados de
+presentar a la Junta Proyectos de Sectores Desarrollados o designados para
+desarrollo.
+20. JPE-14 Octava Extensién - Eximir a la AAA del proceso de consulta de ubicacion y los
+permisos propios de dicho proceso a proyectos que fomenten infraestructura de
+energia renovable en las instalaciones de la AAA y cuyo propésito sera servir y
+12| REGLAMENTO CONJUNTO
+
+proveer energia a las mismas.
+21. JPE-16 - Eximiendo a la Administracién de Parques y Recreos Publicos de la
+Presentacién de Planos de Construccién de Facilidades Recreativas.
+22. JPE-18 - Eximiendo a la Corporacién de Renovacién Urbana y Vivienda de la
+Presentacién de Planos de Construccién de Edificios para Vivienda Publica.
+23. JPE-18 Primera Extensién - Eximiendo a la Corporacién de Renovacién Urbana y
+Vivienda de la Presentacién de Planos de Construccién de Centros Comunales en
+Proyectos de Vivienda.
+24, JPE-21 - Eximiendo a la Corporacién de Desarrollo Rural del Requisito de someter en
+Consulta previa a la Junta de Planificacidn ciertos Proyectos de Construccién segun
+indicado.
+25. JPE-22 - Eximiendo a la Autoridad de las Fuentes Fluviales de! Requisito de Revisién
+de Proyectos Finales de Electrificacidn en Comunidades Rurales y la Corporacién de
+Renovacién Urbana y Vivienda según indicado.
+26. JPE-22 Primea Extensién - Eximiendo a la Autoridad de las Fuentes Fluviales del
+Requisito de Revisién de Proyectos Finales de Electrificacion rural para servir a fincas
+familiares de la Corporacién para el Desarrollo Rural. :
+27. JPE-22 Segunda Extensién - Eximiendo a la Autoridad de las Fuentes Fluviales de la
+Presentacién de Planos de Construccién de varios tipos de Proyectos.
+28. JPE-22 Tercera Extensién - Eximiendo a ia Autoridad de las Fuentes Fluviales de la
+Presentacién de Planos de Construccién para la Instalacién de Lineas de Transmisién
+de alto voltaje.
+29, JPE-22 Cuarta Extension - Eximiendo a la Autoridad de las Fuentes Fluviales de la
+Presentacién de Planos de Construccién para Lineas de Distribucién de Energia
+Eléctrica.
+30. JPE-22 Quinta Extensién - Enmendando las condiciones establecidas en las
+exenciones concedidas a la Autoridad de Energia Eléctrica.
+31. JPE-25 - Eximiendo a los Municipios de someter a la consideracién de la Junta de
+Planificación y a la Administracién de Reglamentos y Permisos (ARPE) de ciertos
+Proyectos Publicos Municipales.
+32. JPE-25 Primera Extensién - Adoptando Enmiendas a la Resolucién JPE-25 para Eximir
+a los Municipios de someter a la consideracién de ia Junta Consultas de Ubicacién
+sobre ciertos Proyectos de Ampliacién y Construccién de Edificios.
+33, JPE-25 Segunda Extension - Adoptando Enmiendas a las Resoluciones JPE-25 para
+Eximir a los Municipios de someter a la consideracién de la Junta Consultas de
+Ubicacion sobre ciertos Proyectos de Recreacién y Vivienda.
+34. JPE-25 Tercera Extensién - Adoptando Enmiendas a las Resoluciones JPE-25 para
+Eximir a los Municipios de someter a la consideracién de la Junta de Planificacién
+Consultas de Mejoras Publicas para Proyectos de Instalacién de Placas Solares y
+ciertas Transacciones.
+35. JPE-27 - Eximiendo al Departamento de la Vivienda por conducto de la Corporacién
+de Renovacién Urbana y Vivienda de la Presentacién de Proyectos de Venta de
+Solares en la Zona Urbana.
+36. JPE-28 - Eximiendo a la Autoridad de Tierras y a la Corporacién para el Desarrollo
+Rural de la Presentacién de Proyectos de Arrendamiento de Terrenos para fines
+Agricolas.
+37. JPE-30 - Eximiendo a la Compajiia de Fomento Industrial de la Presentacién de
+Proyectos de Arrendamiento y Venta de Solares para fines industriales.
+REGLAMENTO CONJUNTO [13
+
+38. JPE-30 Primera Extensién - Eximiendo a !a Compafifa de Fomento Industrial de la
+Presentacién de Proyectos de Arrendamiento y Venta de solares para fines
+Industriales.
+39, JPE-31 - Eximiendo a la Administracién de Terrenos de la Presentacién de Proyectos
+de arrendamiento de terrenos de su propiedad.
+40, JPE-31 Primera Extensión - Enmendando Resolucién
+41. JPE-32 - Eximiendo a la Autoridad de los Puertos de la Presentacién de Proyectos de
+arrendamiento de terrenos y de Estructuras en Zonas de Puertos y Aeropuertos de
+su propiedad.
+42. JPE-32 Primera Extensién - Eximiendo a la Autoridad de los Puertos de fa
+Presentacion de Propuestas o proyectos de arrendamiento de terrenos y/o
+estructuras de su propiedad realizados por dicha Autoridad mediante contratos de
+alianzas con la Junta para las alianzas publico privadas.
+43, JPE-32 Segunda Extensién - Eximiendo a la Autoridad de los Puertos y a la Compafifa
+de Fomento Industrial de la presentacién de Consultas de Transaccién de Terrenos
+Publicos y/o de la presentacin y aprobacion de planos y resoluciones de lotificacion
+de terrenos relacionadas con el arrendamiento, subarrendamiento, constitucién de
+derechos de superficie, usufructo y/o uso de terrenos, estructuras existentes y/o
+proyectos de construccién de nuevas estructuras para mantenimiento, reparacién
+y/o acondicionamiento de naves aéreas.
+44, JPE-34 - Para Eximir a la Autoridad de Energia Eléctrica de someter en Consulta a la
+Junta los Casos de Electrificacién Rural que se ajustan al costo establecido por la
+Junta para los mismos y para Establecer Criterios de Evaluacién para conceder el
+servicio.
+4S. JPE-34 Primera Extensión - Para Eximir a la Autoridad de Energia Eléctrica de someter
+en Consulta a la Junta los casos de Electrificacin Rural y para establecer criterios de
+evaluacién para conceder el servicio.
+46. JPE-35 - Eximiendo a la Administracién de Vivienda Rural de Radicar Transacciones
+ante la Junta o a la Administracién de Reglamentos y Permisos (ARPE} para traspasar
+terrenos dedicados a Parques en las Comunidades Rurales.
+47. 3PE-36 - Eximiendo a los Municipios de someter a fa consideracién de la Junta
+Consultas de Ubicacién sobre Cobertizos en Vias Publicas Estatales y Municipales.
+48. JPE-37 - Eximiendo a la Administracién de Terrenos de la Presentacién de Proyectos
+de Segregacién y Venta de Terrenos y Constitucién de Servidumbres a favor de
+Agencias Exentas de someter Planos de Construccién y Adquisicion de Terrenos.
+49. JPE-38 - Para eximir a la Corporación para el Desarrollo Rural de someter a la Junta
+Consultas de Ubicacién para la Adquisicién de Terrenos para Proyectos de Fincas
+Familiares.
+50. JPE-38 Primera Extensién - Para Eximir a la Corporacién para el Desarrollo Rural de
+someter a la Junta Consulta de Ubicacién para la Adquisicién de Terrenos para
+Proyectos de Fincas Familiares.
+51. JPE-38 Segunda Extensión - Para Eximir a la Corporacion para el Desarrollo Rural de
+someter a la Junta Consulta de Ubicacién para la adquisicidén de terrenos para
+Proyectos de Fincas Familiares.
+52. JPE-39 - Para Eximir al Departamento de Recursos Naturales de someter a la Junta
+Consultas de Ubicacion para el Establecimiento de Facilidades de Recreacién Pasiva.
+53. JPE-40 - Eximiendo a las Agencias del Gobierno de someter a la Junta Consultas de
+Ubicacién sobre Construccién o Rehabilitacién de Facilidades a usarse para prestar
+14| REGLAMENTO CONJUNTO
+
+Servicios de Cuidado Diurno para los Hijos de sus Empleados
+54. 4PE-41 - Para Eximir a la Corporacién para el Desarrollo y Administracién de los
+Recursos Marinos, Lacustre y Fluviales de Puerto Rico (CODREMAR) de someter a la
+Junta Consulta de Ubicacién para la Construccién de Villas Pesqueras, Muelles y
+Rampas. :
+55. JPE-42 - Eximiendo a la Autoridad de los Puertos de someter Consultas sobre ciertas
+Obras en Aeropuertos de su propiedad a consideracidn de la Junta.
+56. JPE-42 Primera Extensién - Eximiendo a la Autoridad de los Puertos de someter
+Consultas sobre ciertas obras en Aeropuertos de su propiedad a la consideracién de
+la Junta.
+57. JPE-43 - Para Eximir al Departamento de ja Vivienda y sus dependencias del Tramite
+de Consultas ante la Junta para la Habilitacisn de Viviendas temporeras para el
+realojo de familias en Casos de Desastres.
+58. JPE-45 - Para Eximir al Departamento de Servicios Contra la Adiccién de someter
+Consulta de Ubicacién para Facilidades de Centros de Tratamiento.
+59. JPE-47 - Para Eximir a las Agencias y Dependencias de Gobierno de someter a fa
+consideracidn de la Junta Consultas sobre mejoras publicas de ciertos Proyectos.
+60. JPE-47 Primera Extension - Eximir a la Compafiia de Parques Nacionales de presentar
+a la Junta consultas sobre mejoras publicas, contratos de arrendamiento a
+concesionarios para instalaciones, propiedad o administrados por la CPN.
+61. JPE-47 Tercera Extensión - Para aumentar las Exenciones concedidas a las Agencias
+y Dependencias del Gobierno de someter a la consideracién de la Junta de
+Planificacién Consultas sobre mejoras Publicas de Ciertos Proyectos.
+62. JPE-48 - Para Eximir al Departamento de Transportacién y Obras Publicas y a la
+Administracién de Terrenos de someter a la Junta las Transacciones de Terrenos y
+Estructuras Relacionadas con el Proyecto para la Disposicién de Escuelas en Desuso
+(Deed).
+63. JPE-49 - Eximiendo a la Compafiia de Fomento Industrial de someter Proyectos de
+Transacciones de Terrenos ante la Junta para la disposicién de Ciertas Propiedades
+Reservadas para Uso Publico en varias Urbanizaciones Industriales.
+64. JPE-50 - Eximiendo al Departamento de Recursos Naturales y Ambientales de
+someter a la consideracién de la Junta Consultas sobre Transacciones de
+Arrendamiento de Terrenos que se efecttien a través del Programa de Patrimonio
+Natural.
+65. JPE-51 - Eximiendo a la Universidad de Puerto Rico de la Presentacién de Proyectos
+para la venta de bienes inmuebles a co-duefios en aquellos casos en que el mismo
+sea adquirido por transferencia de bienes del Estado Libre Asociado por Herencia AB-
+Intestato.
+66. JPE-94-052 - Eximiendo a la Autoridad de Tierras de someter a la consideracién de la
+Junta y a la Administracién de Reglamentos y Permisos (ARPe) los Tramites para la
+formacién de Solares Residenciales para Agregados de Buena Fe.
+67. JPE-94-053 - Eximiendo a la Oficina para la Liquidación de la Cuentas de la
+Corporacién de Renovacién Urbana y Vivienda de Puerto Rico de someter Consulta
+de Ubicacién para la Disposicidbn y Venta de los Terrenos y Propiedades bajo su
+jurisdiccion.
+68. JPE-94-54 Primera Extensién - Haciendo Extensiva las Disposiciones de la Resolucién
+JPE-94-054 al Departamento de la Vivienda para eximir de la Radicacién de Consultas
+de Ubicacién para el Uso de los Terrenos que vendan y a presentar tinicamente fa
+REGLAMENTO CONJUNTO pis
+
+Transacción (JGT) de los Terrenos.
+69. JPE-03-060 - Para Eximir a las Agencias y Dependencias del Gobierno de someter a la
+Consideracion de la Junta Mejoras Pdblicas en las Comunidades Especiales.
+70. JPE-03-061 - Eximir a fa Administracién de Terrenos de la Presentación de
+Transacciones para la Adquisicién de Terrenos en determinadas areas.
+71. JPE-2009-062 - Eximiendo a la Autoridad de Tierras de la presentacion de Consulta
+de Segregacién y Transaccién de la Transferencia de Terrenos ocupados por
+Comunidades al Dpto. Vivienda o Municipio.
+72. JPE-2010-064 - Para eximir a la Compaiiia para el Desarrollo integral de fa Peninsula
+de Cantera de Presentar el Plano de Mensura en las Transacciones de Terrenos ante
+la JP.
+73, JPE-2010-065 - Para Eximir a las Agencias, Departamentos, Corporaciones Publicas y
+Autoridades del Gobierno de Puerto Rico de Cumplir con el requisito de consulta de
+transaccion para Transferir propiedades Inmuebles a los Municipios.
+74, JPE-2016-068 - Eximir Autoridad Financiamiento Vivienda PR a someter a la
+consideracién de la JP consultas de mejoras ptblicas para transacciones de
+adquisicién, permuta, venta, cesién y arrendamientos de propiedades relacionados
+con los programas que administra.
+75. JPE-2018 -069 - Eximir Agencias, Corporaciones e Instrumentalidad Publicas Rama
+Ejecutiva someter a JP, Transacciones para Disposicién y Venta de Propiedades
+Inmuebles Aprobadas por Comité de Evaluacién y Disposicién de Bienes Inmuebles
+Bajo Ley 26-2017.
+--FIN DEL TOMO--
+16| REGLAMENTO CONJUNTO
